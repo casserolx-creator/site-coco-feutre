@@ -313,6 +313,33 @@ h4 {
   gap: clamp(1rem, 3vw, 1.6rem);
 }
 
+.tamagochu-group {
+  margin-top: clamp(2rem, 5vw, 3.65rem);
+  scroll-margin-top: 7rem;
+}
+
+.tamagochu-group h3 {
+  margin: 0 0 1rem;
+  font-family: "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+  font-size: clamp(1.5rem, 3.5vw, 2.45rem);
+  line-height: 1.1;
+}
+
+.tamagochu-group .game-link {
+  grid-template-rows: auto 1fr;
+}
+
+.tamagochu-group .game-link-content {
+  grid-template-rows: auto 1fr auto;
+  align-content: stretch;
+}
+
+@media (min-width: 1080px) {
+  .mini-game-links {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 .game-link {
   display: grid;
   overflow: hidden;

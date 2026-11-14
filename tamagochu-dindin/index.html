@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf3df">
+  <meta name="description" content="Jouez avec Dindin, le petit dindon bleu de la Ferme Foin-Foin.">
+  <title>Tamagochu Dindin · Coco Feutre</title>
+  <link rel="icon" href="images/face.webp" type="image/webp">
+  <link rel="preload" href="images/ferme.webp" as="image">
+  <link rel="preload" href="images/face.webp" as="image">
+  <link rel="preload" href="images/coque.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="game.js?v=3" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="../#tamagochus" aria-label="Retour aux Tamagochus Coco Feutre">
+      <span class="brand-flower" aria-hidden="true">✿</span><span>Coco Feutre</span>
+    </a>
+    <a class="place" href="../#tamagochus">← Les Tamagochus</a>
+  </header>
+  <main class="layout">
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="series">Les Tamagochus</p>
+        <h1 id="title">Dindin<span> !</span></h1>
+        <p class="tagline">Le petit dindon bleu<br class="desktop-break"> de la Ferme Foin-Foin.</p>
+      </div>
+      <div class="feedback">
+        <div class="speech" role="status" aria-live="polite" aria-atomic="true">
+          <span class="speech-icon" id="speech-icon" aria-hidden="true">♥</span>
+          <p id="speech">Un petit coucou à Dindin ?</p>
+        </div>
+        <div class="discoveries">
+          <div class="discovery-label"><span>Animations découvertes</span><output id="count">0 / 7</output></div>
+          <ul id="stamps" aria-label="Animations découvertes"></ul>
+        </div>
+      </div>
+      <p class="keyboard">Au clavier <kbd>A</kbd> <kbd>B</kbd> <kbd>X</kbd> <kbd>Y</kbd> <kbd>L</kbd> <kbd>R</kbd> <kbd>Espace</kbd></p>
+    </section>
+    <section class="toy" aria-label="Console-œuf de Dindin">
+      <img class="shell-art" src="images/coque.webp" alt="" aria-hidden="true">
+      <div class="toy-face">
+        <div class="top">
+          <button class="button shoulder lilac" data-action="coucou"><b>L</b><span>Coucou</span></button>
+          <button class="sound" type="button" id="sound" aria-pressed="true">Son <b id="sound-status" aria-hidden="true">ON</b></button>
+          <button class="button shoulder turquoise" data-action="boire"><b>R</b><span>Boire</span></button>
+        </div>
+        <div class="bezel">
+          <div class="screen" id="screen" data-action="idle" aria-hidden="true">
+            <div class="landscape"></div>
+            <div class="night"></div><span class="moon">☾</span>
+            <img class="cabane" src="images/cabane.webp" alt="">
+            <div class="poulain">
+              <img class="gripolain" src="images/gripolain.webp" alt="">
+              <img class="surprise" src="images/gripolain-surpris.webp" alt="">
+            </div>
+            <div class="flight" id="flight"></div>
+            <div class="actor"><img id="dindin" src="images/face.webp" alt=""></div>
+            <div class="grain-cloud"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="bowl"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b>✿</b></div>
+            <div class="bucket"><i></i><b></b></div>
+            <div class="drops"><i></i><i></i><i></i></div>
+            <span class="symbol" id="symbol"></span>
+            <span class="salutation">Coucou&nbsp;!</span>
+            <span class="surprise-mark">!</span>
+          </div>
+        </div>
+        <div class="controls">
+          <button class="button golden" data-action="danser"><b>A</b><span>Danser</span></button>
+          <button class="button pink" data-action="manger"><b>B</b><span>Manger</span></button>
+          <button class="button green" data-action="jouer"><b>X</b><span>Jouer</span></button>
+          <button class="button peach" data-action="dodo"><b>Y</b><span>Dodo</span></button>
+        </div>
+        <div class="base">
+          <span class="vents" aria-hidden="true"><i></i><i></i><i></i></span>
+          <button class="bidou" data-action="bidou">Petit Coin Bidou <span aria-hidden="true">♥</span></button>
+          <span class="vents" aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
